@@ -1,0 +1,7 @@
+{
+  "python.defaultInterpreterPath": "C:/Users/HP/anaconda3/envs/lightfm-env/python.exe",
+  "python.terminal.activateEnvironment": true,
+  "code-runner.executorMap": {
+    "python": "C:/Users/HP/anaconda3/envs/lightfm-env/python.exe"
+  }
+}
